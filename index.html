@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+    <div class="mumtoza">
+        <div class="display">
+            <div>display:flex;</div>
+            <div>display:flex;</div>
+            <div>display:flex;</div>
+            <div>display:flex;</div>
+        </div>
+        <div class="rasmlar">
+            <img src="6b832207f9983a8ca4fe561fd38ac568d6ce21ab.png" alt="">
+            <img src="3b62fc4d89025da8f7202688afd8feb1da278bec.png" alt="">
+        </div>
+        <div class="flexbox">
+            <button>flexbox</button>
+        </div>
+        <div class="info">
+            <div class="box">
+                <div>
+                    CSS Flexbox — это технология для создания сложных гибких макетов за счёт правильного
+                    размещения элементов на странице.
+                </div>
+            </div>
+            <div class="box">
+                <div>
+                    Flexbox, veb-dizayn jarayonini sodda qiladi va elementlarni dinamik tarzda joylashuvini
+                    boshqarishga yordam beradi. Bu esa veb sayt yoki ilovalarning yaratilishi va ularga moslashtirilishi
+                    jarayonini yengillashtiradi.
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+<style>
+     * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: sans-serif;
+     text-decoration: none;
+     list-style: none;
+     color: inherit;
+ }
+
+ body {
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .mumtoza {
+     width: 75%;
+     background-color: #343C56;
+     padding: 45px 64px;
+     border-radius: 20px;
+
+ }
+
+ .display {
+     display: flex;
+     justify-content: space-between;
+ }
+
+ .display div {
+     padding: 14px 45px;
+     background-color: red;
+     color: white;
+     border-radius: 30px;
+ }
+
+ .rasmlar {
+     display: flex;
+     justify-content: space-between;
+     margin-top: 30px;
+
+ }
+
+ img {
+     width: 400px;
+     height: 200px;
+ }
+
+ button {
+     background-color: black;
+     padding: 25px 40px;
+     margin: 20px 350px;
+     border: none;
+     border-radius: 10px;
+     color: white;
+ }
+
+ .info {
+     display: flex;
+     justify-content: space-between;
+     gap: 10px;
+ }
+
+ .box {
+     background-color: greenyellow;
+     border: 30px solid red;
+     /* min-width: 400px; */
+     flex: 1;
+     border-radius: 30px;
+     text-align: center;
+ }
+</style>
+</html>
